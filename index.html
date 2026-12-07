@@ -1,0 +1,102 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Spółka na Słowacji. Ty podpisujesz, my robimy resztę.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Oferta Biznes-Słowacja: same pakiety, styl prywatny-briefing.biznes-slowacja.pl. */
+:root{--bg:#0B0E1E;--bg-2:#0F1326;--surface:#12162C;--surface-2:#171C36;--ink:#F3F1EA;--ink-muted:#A6ACC9;--ink-faint:#6E7396;--line:#262B4A;--line-strong:#363C63;--gold:#E7C88A;--gold-deep:#C9A25A;--gold-pale:#F5E7C8;--on-gold:#1B1306;
+--glow:0 0 0 1px color-mix(in srgb,var(--gold) 25%,transparent),0 0 60px -10px color-mix(in srgb,var(--gold) 35%,transparent);
+--f:"Montserrat","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SF Mono",Consolas,monospace;color-scheme:dark}
+*,::before,::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:var(--f);line-height:1.6;overflow-x:hidden;
+background-image:radial-gradient(ellipse 1000px 560px at 15% -8%,color-mix(in srgb,var(--gold) 10%,transparent),transparent 60%),radial-gradient(ellipse 700px 420px at 100% 15%,color-mix(in srgb,var(--gold) 6%,transparent),transparent 65%);background-attachment:fixed}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{text-wrap:balance}button{font-family:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}*{font-variant-numeric:tabular-nums}
+.page{max-width:1000px;margin:0 auto;padding:0 clamp(18px,5vw,32px) 60px;border-top:3px solid var(--gold)}
+.page-inner{padding-top:clamp(28px,6vw,56px)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--on-gold);background:var(--gold);display:inline-block;padding:6px 12px}
+.eyebrow.ghost{background:transparent;color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);padding:5px 11px}
+h1{font-weight:800;font-size:clamp(36px,6.2vw,60px);line-height:1.05;letter-spacing:-.01em;margin-top:24px}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold-deep),var(--gold) 40%,var(--gold-pale));-webkit-background-clip:text;background-clip:text;color:var(--gold);-webkit-text-fill-color:transparent}
+.lede{max-width:58ch;margin-top:18px;font-size:17px;color:var(--ink-muted)}
+.card{background:var(--surface);border:1px solid var(--line);padding:clamp(20px,3vw,28px);display:flex;flex-direction:column}
+.plate{align-self:flex-start;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--ink-muted);border:1px solid var(--line-strong);padding:5px 10px;margin-bottom:18px;text-transform:uppercase}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.plan{position:relative;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+.plan:hover{border-color:color-mix(in srgb,var(--gold) 45%,var(--line))}
+.plan .price{font-family:var(--mono);font-size:clamp(30px,4vw,38px);font-weight:600;line-height:1}.plan .price small{font-size:15px;color:var(--ink-faint);margin-left:4px}
+.plan .for{margin-top:14px;font-size:15px;font-weight:700;line-height:1.4}
+.plan .dur{margin-top:10px;font-family:var(--mono);font-size:11px;font-weight:600;color:var(--gold);letter-spacing:.05em;text-transform:uppercase}
+.plan ul{list-style:none;padding:0;margin-top:18px;display:flex;flex-direction:column;gap:11px}
+.plan li{font-size:13.5px;line-height:1.5;color:var(--ink-muted);padding-left:18px;position:relative}.plan li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--gold)}
+.plan li b{color:var(--ink);font-weight:600}
+.plan .tag{position:absolute;top:-11px;right:16px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:var(--on-gold);padding:3px 9px}
+.plan .choose{margin-top:auto;padding-top:22px;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint)}
+.plan[aria-pressed=true]{border-color:var(--gold);box-shadow:var(--glow)}.plan[aria-pressed=true] .plate{color:var(--on-gold);background:var(--gold);border-color:var(--gold)}.plan[aria-pressed=true] .choose{color:var(--gold)}
+.addon{margin-top:16px;border:1px solid var(--line);background:var(--surface-2);padding:22px;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:20px;align-items:center}
+.addon h3{font-size:16px;font-weight:700}.addon h3 span{font-family:var(--mono);color:var(--gold);margin-left:8px}.addon p{font-size:13.5px;color:var(--ink-muted);margin-top:6px}
+.toggle{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tbtn{background:var(--bg-2);border:1px solid var(--line-strong);color:var(--ink-muted);padding:14px 12px;font-size:14px;font-weight:600;cursor:pointer}
+.tbtn[aria-pressed=true]{border-color:var(--gold);color:var(--on-gold);background:var(--gold)}
+.final-cta{margin-top:clamp(56px,8vw,90px);text-align:center;padding:clamp(36px,6vw,56px) clamp(20px,5vw,40px);background:var(--surface);border:1px solid var(--gold-deep);box-shadow:var(--glow)}
+.final-cta h2{font-size:clamp(24px,3.6vw,34px);max-width:24ch;margin:16px auto 0}
+.total{margin-top:14px;font-family:var(--mono);font-size:clamp(30px,5vw,42px);font-weight:600;color:var(--gold)}
+.final-cta p{margin:14px auto 0;max-width:50ch;color:var(--ink-muted);font-size:15.5px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+.btn{display:inline-flex;align-items:center;font-weight:700;font-size:14.5px;padding:16px 28px;text-decoration:none;border:1px solid transparent;letter-spacing:.02em}
+.btn-gold{background:var(--gold);color:var(--on-gold)}.btn-gold:hover{background:var(--gold-pale)}
+.btn-ghost{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.final-note{margin-top:18px;font-size:12.5px;color:var(--ink-faint)}
+.foot{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--ink-faint)}
+@media(max-width:820px){.plans,.addon{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div class="page"><div class="page-inner">
+<span class="eyebrow">Oferta prywatna · biznes-słowacja.pl</span>
+<h1 id="h1"></h1>
+<p class="lede" id="lead"></p>
+<div class="plans" id="plans"></div>
+<div class="addon"><div><h3>Pakiet Rezydencji<span>+3 000 €</span></h3><p>Meldunek i adres na Słowacji, rezydencja podatkowa i słowackie prawo jazdy. Wszystko koordynujemy my, ty nie szukasz nikogo osobno. W Gold razem 11 000 €.</p></div>
+<div class="toggle" id="rez"><button type="button" class="tbtn" data-v="0">Bez rezydencji</button><button type="button" class="tbtn" data-v="1">Z rezydencją</button></div></div>
+<div class="final-cta">
+<span class="eyebrow ghost" id="selT"></span>
+<div class="total" id="tot"></div>
+<h2>Wybierz pakiet i daj znać. Resztą zajmujemy się my.</h2>
+<p id="ctaP"></p>
+<div class="btns"><a class="btn btn-gold" id="st" href="#" target="_blank" rel="noopener"></a><a class="btn btn-ghost" id="wa" href="#" target="_blank" rel="noopener">Napisz na WhatsApp</a><a class="btn btn-ghost" id="ml" href="#">Napisz e-mail</a></div>
+<p class="final-note">Martin Vlk · +48 735 046 929 · martin.vlk@biznes-slowacja.pl</p>
+</div>
+<div class="foot"><span>Biznes-Słowacja · Oferta prywatna</span><span>Materiał prywatny, niepubliczny</span></div>
+</div></div>
+<script>
+const C={"stripe": "#", "zaliczka": 500, "wa": "48735046929", "phone": "+48 735 046 929", "email": "martin.vlk@biznes-slowacja.pl", "headline": ["Spółka na Słowacji.", "Ty podpisujesz, my robimy resztę."], "lead": "Trzy pakiety, jeden partner. Wybierasz zakres, a my prowadzimy wszystko: od notariusza, przez KRS i bank, po rejestrację samochodu.", "pick": 2, "rezydencja": false};
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const f=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g," "),Z=C.zaliczka||0,hasPay=C.stripe&&C.stripe!=="#";
+$("h1").append(C.headline[0],el("br"),el("em",C.headline[1]));$("lead").textContent=C.lead;
+/* ceny: cennik.md; zakres i czas: biznes-slowacja.pl; [nazwa, cena, dla kogo, czas, [korzyści], cena z rezydencją] */
+const P=[["Start",3800,"Najtańszy start, gdy bank i adres masz po swojej stronie.","20–41 dni",
+ ["<b>Gotowa spółka z aktywnym VAT UE.</b> Nie czekasz na rejestrację VAT od zera.","<b>Formalności w słowackim KRS robimy my.</b> Nie chodzisz po urzędach.","<b>Jeden podpis u notariusza we Wrocławiu.</b>"],6800],
+["Premium",6400,"Spółka gotowa do pracy w dwa tygodnie, bez szukania banku i księgowej.","7–14 dni",
+ ["<b>Notariusz przyjeżdża do twojego miasta.</b> Nie tracisz dnia na dojazdy.","<b>Konto firmowe otwarte.</b> Możesz płacić i przyjmować pieniądze.","<b>Siedziba na 12 miesięcy w cenie.</b>","<b>Spotkanie z księgową.</b> Wiesz od początku, jak rozliczać spółkę."],9400],
+["Gold",8700,"Dla tych, którzy kupują samochód. Od spółki po tablice w jednym ręku.","7–14 dni",
+ ["<b>Wszystko z Premium.</b>","<b>Rejestracja samochodu na spółkę.</b> Auto kupujesz i rejestrujesz we właściwej kolejności, z nami.","<b>Wszystkie zmiany w KRS po naszej stronie.</b>","<b>Jeden opiekun od pierwszego podpisu do odbioru auta.</b>"],11000]];
+let c=C.pick??2,r=C.rezydencja?1:0;
+P.forEach((p,i)=>{const b=el("button",null,"card plan");b.type="button";if(i===2)b.append(el("span","Pod samochód","tag"));
+b.append(el("span",p[0],"plate"));const pr=el("div",f(p[1]),"price");pr.append(el("small","€"));b.append(pr,el("div",p[2],"for"),el("div","Czas: "+p[3],"dur"));
+const u=el("ul");p[4].forEach(t=>{const li=el("li");li.innerHTML=t;u.append(li)});b.append(u,el("span","Wybierz","choose"));
+b.onclick=()=>{c=i;upd()};$("plans").append(b)});
+[...$("rez").children].forEach(b=>b.onclick=()=>{r=+b.dataset.v;upd()});
+if(!hasPay){$("st").remove();$("wa").className="btn btn-gold"}
+function upd(){const p=P[c],tot=r?p[5]:p[1];
+[...$("plans").children].forEach((b,j)=>{b.setAttribute("aria-pressed",j===c);b.querySelector(".choose").textContent=j===c?"Wybrany":"Wybierz"});
+[...$("rez").children].forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===r));
+$("selT").textContent="Twój wybór: "+p[0]+(r?" + rezydencja":"");$("tot").textContent=f(tot)+" €";
+$("ctaP").textContent=hasPay?"Startujemy od zaliczki "+f(Z)+" €, którą odliczamy od ceny. Po wpłacie dostajesz umowę i fakturę.":"Napisz, który pakiet wybierasz. Odeślemy umowę i fakturę zaliczkową.";
+if(hasPay)$("st").textContent="Wpłać zaliczkę "+f(Z)+" €";
+const t="Dzień dobry, wybieram pakiet "+p[0]+(r?" z Pakietem Rezydencji":"")+" ("+f(tot)+" €).";
+$("wa").href="https://wa.me/"+C.wa+"?text="+encodeURIComponent(t);
+$("ml").href="mailto:"+C.email+"?subject="+encodeURIComponent("Biznes-Słowacja: pakiet "+p[0])+"&body="+encodeURIComponent(t)}
+upd();
+</script></body></html>
